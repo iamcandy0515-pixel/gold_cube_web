@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #1a1a1a; /* Dark studio background */
+    font-family: sans-serif;
+}
+
+canvas {
+    display: block;
+}
