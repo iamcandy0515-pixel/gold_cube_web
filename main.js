@@ -1,6 +1,9 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { supabase } from './supabaseClient.js';
+
+console.log('Supabase client initialized:', supabase);
 
 // Scene setup
 const scene = new THREE.Scene();
